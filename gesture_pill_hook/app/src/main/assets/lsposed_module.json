@@ -1,0 +1,19 @@
+{
+  "id": "com.example.gestpillhook",
+  "name": "GesturePillHook",
+  "description": "LSPosed hook to force gesture pill visible in SystemUI (experimental).",
+  "version": "0.1",
+  "versionName": "0.1",
+  "minApi": 21,
+  "maxApi": 33,
+  "author": "yourname",
+  "lsposed": {
+    "supported": ["com.android.systemui"],
+    "hooks": [
+      {
+        "name": "force_pill",
+        "class": "com.example.gestpillhook.Hook"
+      }
+    ]
+  }
+}

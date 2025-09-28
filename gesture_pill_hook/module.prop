@@ -1,0 +1,7 @@
+id=com.example.gestpillhook
+name=GesturePillHook
+version=0.1
+versionCode=1
+author=you
+
+description=LSPosed/Xposed module to attempt forcing gesture pill visible in SystemUI (experimental).
